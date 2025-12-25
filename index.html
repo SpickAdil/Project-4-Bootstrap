@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 4</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+        #ani-bar {
+            width: 100%;
+        }
+        #ani-bar2{
+            height: 100em;
+        }
+        #ani-bar2:hover{
+            animation: bar-inc2 5s forwards;
+        }
+
+        #ani-bar:hover {
+            animation: bar-inc 5s ease-in-out forwards;
+        }
+        /**/
+        @keyframes bar-inc2 {
+            from {
+                width: 100%;
+            }
+
+            to {
+                width: 1%;
+            }
+        }
+        @keyframes bar-inc {
+            from {
+                width: 100%;
+            }
+
+            to {
+                width: 1%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-primary">
+    <center><h1 class="text-light display-4">Hovering slider</h1></center>
+    <div class="progress" style="height: 40px; margin: 50px;">
+        <div id="ani-bar" class="progress-bar progress-bar-striped progress-bar-animated bg-danger">
+            <center>
+            <h1>Hover over the bar a find out what it does.............................................................................................................</h1>    
+            </center>
+        </div>
+    </div>
+    <center>
+        <h1 class="display-4 text-light">Hover over the dots</h1>
+     <div class="progress" style="height: 55em; width: 35px; margin: 50px;">
+        <div id="ani-bar2" class="progress-bar progress-bar-striped progress-bar-animated bg-danger">
+            <center>
+                <h1>....
+                </h1>
+            </center>
+        </div>
+    </div>    
+    </center>
+   
+</body>
+</html>
